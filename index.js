@@ -1,7 +1,12 @@
-// Complete the function using object destructuring.
-
+let students =[
+    {name: "dia",dept:"BCA",age:"18"},
+    {name: "priya",dept:"BCA",age:"19"},
+    {name: "riya",dept:"BCA",age:"19"},
+];
 function getStudentDetails(students) {
-    // Write your code here
+    for(const {name,age,dept} of  students){
+        console.log(name,age,dept);
+    }// Write your code here
 }
 
-module.exports = getStudentDetails;
+getStudentDetails(students);
